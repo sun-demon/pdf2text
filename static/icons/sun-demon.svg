@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000"
+     height="1000"
+     viewBox="0 0 1000 1000">
+
+  <defs>
+    <clipPath id="cut-off">
+      <circle cx="500" cy="600" r="400" />
+    </clipPath>
+  </defs>
+  
+  <g transform="translate(0,-7)">
+
+    <!-- Pentagram white stroke-->
+    <path d="
+      M500 242
+      L709.6 890.2
+      L157.2 486.8
+      L842.8 486.8
+      L290.4 890.2
+      Z"
+      fill="none"
+      stroke="white"
+      stroke-width="72"
+      stroke-linejoin="miter"
+      stroke-miterlimit="10"
+      clip-path="url(#cut-off)"/>
+    
+    <!-- Base ring -->
+    <circle cx="500" cy="600" r="390"
+            fill="none"
+            stroke="#ffef3f"
+            stroke-width="24"/>
+
+    <!-- Crescent (demon horns) -->
+    <path
+      fill="#ff4040"
+      fill-rule="evenodd"
+      d="
+        M 500 14.2552
+        a 230.1141 230.1141 0 1 0 0 460.2282
+        a 230.1141 230.1141 0 1 0 0 -460.2282
+    
+        M 500 14.2552
+        a 193.835 193.835 0 1 0 0 387.67
+        a 193.835 193.835 0 1 0 0 -387.67
+      "
+    />
+    <!-- <circle
+        cx="500"
+        cy="244.3693"
+        r="230.1141"
+        fill="#ff8080"
+        stroke="red"
+        stroke-width="12"
+    />
+    <circle
+        cx="500"
+        cy="208.0902"
+        r="193.8350"
+        fill="#ff8080"
+        stroke="red"
+        stroke-width="12"
+    /> -->
+  
+    <!-- Pentagram black fill-->
+    <path d="
+      M500 242
+      L709.6 890.2
+      L157.2 486.8
+      L842.8 486.8
+      L290.4 890.2
+      Z"
+      fill="none"
+      stroke="black"
+      stroke-width="24"
+      stroke-linejoin="miter"
+      stroke-miterlimit="10"/>
+    
+  </g>
+  
+</svg>

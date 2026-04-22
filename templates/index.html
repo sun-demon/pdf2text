@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>pdf2text — OCR из PDF</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free text recognition from PDF using Tesseract OCR">
+
+    <!-- favicon for pdf2text -->
+    <link rel="icon" href="/static/icons/favicon.svg">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+
+    <div class="brand">
+        <!-- icon pdf2text -->
+        <img src="/static/icons/favicon.svg" class="logo" alt="pdf2text logo">
+        <span>pdf2text</span>
+    </div>
+
+    <div class="theme">
+        <span id="themeLabel">dark mode</span>
+
+        <label class="switch">
+            <input type="checkbox" id="themeToggle">
+            <span class="slider"></span>
+        </label>
+    </div>
+
+</header>
+
+
+<main class="layout">
+
+    <section class="panel">
+        <h3>📄 PDF preview</h3>
+        <input type="file" id="fileInput" accept=".pdf">
+        <div class="preview-container">
+            <iframe id="preview" title="PDF Preview"></iframe>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h3>📝 Extracted text</h3>
+        <button id="runOcrBtn" onclick="upload()">Run OCR</button>
+        <div id="status" class="status">Ready</div>
+        <pre id="output">Upload a PDF file to begin...</pre>
+    </section>
+
+</main>
+
+
+<footer class="footer">
+
+    <div>
+        <b>pdf2text</b><br>
+        <span>FastAPI • Tesseract OCR</span>
+    </div>
+
+    <div>
+        <b>author</b><br>
+        <!-- favicon github for sun-demon -->
+        <div class="author-link">
+            <img src="/static/icons/sun-demon.svg" class="github-icon" alt="GitHub">
+            <a href="https://github.com/sun-demon" target="_blank" rel="noopener noreferrer">Sun demon</a>
+        </div>
+    </div>
+
+    <div>
+        <b>repository</b><br>
+        <a href="https://github.com/sun-demon/pdf2text" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+
+</footer>
+
+
+<script src="/static/app.js"></script>
+</body>
+</html>
